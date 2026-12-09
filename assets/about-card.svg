@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">whoami: Faraz Tariq</title>
+  <desc id="desc">Terminal-style card. Faraz Tariq, Full Stack Developer working on Python and GenAI applications, based in Islamabad, Pakistan.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#00d4ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="win">
+      <rect x="10" y="10" width="880" height="450" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 15px; fill: #c9d1d9; }
+    .title { font-size: 13px; fill: #ffffff; }
+    .user { fill: #22c55e; font-weight: 700; }
+    .path { fill: #00d4ff; font-weight: 700; }
+    .cmd { fill: #ffffff; }
+    .name { fill: #a855f7; font-weight: 700; font-size: 17px; }
+    .key { fill: #00d4ff; }
+    .colon { fill: #8b949e; }
+    .str { fill: #facc15; }
+    .hl { fill: #a855f7; }
+    .note { fill: #8b949e; font-style: italic; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+  </style>
+
+  <!-- window -->
+  <rect x="10" y="10" width="880" height="450" rx="14" fill="#0d1117"/>
+  <g clip-path="url(#win)">
+    <rect x="10" y="48" width="880" height="140" fill="url(#glow)"/>
+    <rect x="10" y="10" width="880" height="38" fill="url(#bar)"/>
+  </g>
+  <rect x="10" y="10" width="880" height="450" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="36" cy="29" r="6" fill="#ff5f56"/>
+  <circle cx="56" cy="29" r="6" fill="#ffbd2e"/>
+  <circle cx="76" cy="29" r="6" fill="#27c93f"/>
+  <text class="title" x="450" y="34" text-anchor="middle">faraz@devlytics: ~</text>
+
+  <!-- $ whoami -->
+  <g>
+    <text x="36" y="82"><tspan class="user">faraz@devlytics</tspan><tspan class="colon">:</tspan><tspan class="path">~</tspan><tspan class="colon">$ </tspan><tspan class="cmd">whoami</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="110"><tspan class="name">Faraz Tariq</tspan><tspan class="colon"> · </tspan><tspan>Full Stack Developer | Python &amp; GenAI Applications</tspan></text>
+  </g>
+
+  <!-- $ cat profile.yml -->
+  <g>
+    <text x="36" y="148"><tspan class="user">faraz@devlytics</tspan><tspan class="colon">:</tspan><tspan class="path">~</tspan><tspan class="colon">$ </tspan><tspan class="cmd">cat profile.yml</tspan></text>
+  </g>
+
+  <g>
+    <text x="36" y="176" class="key">location</text><text x="150" y="176" class="colon">:</text>
+    <text x="168" y="176" class="str">Islamabad, Pakistan</text>
+  </g>
+  <g>
+    <text x="36" y="202" class="key">experience</text><text x="150" y="202" class="colon">:</text>
+    <text x="168" y="202">2 years building complete business web apps</text>
+  </g>
+  <g>
+    <text x="36" y="228" class="key">current</text><text x="150" y="228" class="colon">:</text>
+    <text x="168" y="228">Full Stack Developer <tspan class="hl">@ W4Work</tspan> <tspan class="note">(Jun 2025 – Dec 2026)</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="254" class="key">before</text><text x="150" y="254" class="colon">:</text>
+    <text x="168" y="254">Full Stack Developer <tspan class="hl">@ Diplomatic Shuttle Service</tspan> <tspan class="note">(Jan – May 2025)</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="280" class="key">education</text><text x="150" y="280" class="colon">:</text>
+    <text x="168" y="280">BS Computer Science, Virtual University of Pakistan <tspan class="note">(2025)</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="306" class="key">shipped</text><text x="150" y="306" class="colon">:</text>
+    <text x="168" y="306"><tspan class="colon">[</tspan>internal CRM, reporting dashboards, multi-department ERP<tspan class="colon">]</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="332" class="key">ai_work</text><text x="150" y="332" class="colon">:</text>
+    <text x="168" y="332"><tspan class="colon">[</tspan>LLM APIs, RAG with measured evaluation, OpenCV / YOLO<tspan class="colon">]</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="358" class="key">building</text><text x="150" y="358" class="colon">:</text>
+    <text x="168" y="358"><tspan class="hl">Agentic RAG with Evaluation</tspan> <tspan class="note"># LangGraph + Qwen3, in progress</tspan></text>
+  </g>
+  <g>
+    <text x="36" y="384" class="key">approach</text><text x="150" y="384" class="colon">:</text>
+    <text x="168" y="384" class="str">"Own the feature from database and API through to the UI."</text>
+  </g>
+
+  <!-- prompt + cursor -->
+  <g>
+    <text x="36" y="426"><tspan class="user">faraz@devlytics</tspan><tspan class="colon">:</tspan><tspan class="path">~</tspan><tspan class="colon">$ </tspan><tspan class="path cursor">█</tspan></text>
+  </g>
+</svg>
