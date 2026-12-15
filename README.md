@@ -51,7 +51,7 @@
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🔭_BUILDING-Agentic_RAG_with_Evaluation-00d4ff?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/🔭_LATEST-Agentic_RAG_with_Evaluation-00d4ff?style=flat-square&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/🧪_FOCUS-RAG_·_Agentic_AI_·_Computer_Vision-a855f7?style=flat-square&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/🎓_NEXT-MS_in_AI%2FML-22c55e?style=flat-square&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/📍_BASED_IN-Islamabad,_Pakistan-facc15?style=flat-square&labelColor=0d1117"/>
@@ -156,18 +156,20 @@
 <tr>
 <td colspan="2" valign="top">
 <h3>🤖 <a href="https://github.com/RajaFarazTariq/Agentic-RAG-Eval">Agentic RAG with Evaluation</a></h3>
-<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-facc15?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/STATUS-V1%20COMPLETE-22c55e?style=flat-square&labelColor=0d1117"/>
 <a href="https://github.com/RajaFarazTariq/Agentic-RAG-Eval"><img src="https://img.shields.io/badge/REPO-Agentic--RAG--Eval-00d4ff?style=flat-square&labelColor=0d1117&logo=github"/></a>
-<p>An assistant that answers questions about Pakistani university and HEC policies by searching <b>42 official documents (about 1,800 pages)</b>. Every answer cites the document and page it came from.</p>
+<a href="https://huggingface.co/spaces/RajaFarazTariq/agentic-rag-eval"><img src="https://img.shields.io/badge/DEMO-Hugging%20Face%20Space-facc15?style=flat-square&labelColor=0d1117&logo=huggingface"/></a>
+<p>An assistant that answers questions about Pakistani university and HEC policies by searching <b>42 official documents (about 1,800 pages)</b>. Every answer cites the document and page it came from. Five systems, from a plain model to a fully agentic one, were measured step by step on the same test.</p>
 <ul>
-<li><b>Agentic pipeline:</b> built with LangGraph, with question routing, document grading, query rewriting and a hallucination check.</li>
-<li><b>Small open models:</b> Qwen3 (4B / 8B) served with vLLM on Kaggle GPUs; Ollama and Groq for local and hosted runs.</li>
+<li><b>Agentic pipeline:</b> built with LangGraph, with question routing, document grading, query rewriting and a hallucination check. Every loop has a limit, and every model reply is checked.</li>
+<li><b>Small open models:</b> Qwen3 (4B / 8B) served with vLLM on Kaggle's free GPUs; Ollama for local development.</li>
 <li><b>Retrieval:</b> BGE-M3 embeddings in ChromaDB, then a BGE reranker (bge-reranker-v2-m3) picks the best pages.</li>
-<li><b>Evaluation:</b> a hand-built test set of <b>100 questions</b>, including trick questions the documents can't answer, where the right reply is "not found". A second model grades every answer as correct or not and checks that the documents support it. Before trusting its grades, it was tested on answers with planted mistakes and caught all 15.</li>
-<li><b>Early results:</b> the small model alone got 5% of questions right; letting it search the documents first raised that to 75%. Improving the search step found the right page in 14 of 16 cases instead of 5. Final test-set results will be added when the evaluation is complete.</li>
-<li><b>Now:</b> adding steps where the assistant checks its own work: judging whether the pages it found are relevant, rewriting unclear questions and verifying that answers are backed by the documents.</li>
+<li><b>Evaluation:</b> a hand-built test set of <b>100 questions</b>, including trick questions the documents can't answer, where the right reply is "not found". A second model (gpt-oss-120b on Groq) grades every answer as correct or not and checks that the documents support it. Before the real grading it caught all 15 planted mistakes, and 40 of its grades were then checked by hand: all 40 agreed on right against wrong.</li>
+<li><b>Results:</b> searching the documents raised accuracy from <b>5–9%</b> (the model alone) to <b>75–77%</b>, and the reranker to <b>84–86%</b>. The agentic steps answered more two-part questions and made fewer unsupported claims (with Qwen3-8B: <b>10 → 13 of 20</b>, and <b>91% → 97%</b> faithful), but overall they stayed within chance of the reranker (82–85%) at 2 to 3 times the time. Significance tests, a study of every wrong answer and the limits are in the repo.</li>
+<li><b>Demo:</b> browse every official answer with its grade, the steps each system took and the passages it read. A live version runs on Kaggle's free GPUs.</li>
+<li><b>Next:</b> questions in Urdu and Roman Urdu over the same English documents.</li>
 </ul>
-<sub><code>Python</code> <code>LangGraph</code> <code>Qwen3 (4B/8B)</code> <code>vLLM</code> <code>ChromaDB</code> <code>BGE-M3</code> <code>BGE-reranker-v2-m3</code> <code>Ollama</code> <code>Groq</code></sub>
+<sub><code>Python</code> <code>LangGraph</code> <code>Qwen3 (4B/8B)</code> <code>vLLM</code> <code>ChromaDB</code> <code>BGE-M3</code> <code>BGE-reranker-v2-m3</code> <code>Gradio</code> <code>Hugging Face</code> <code>Ollama</code> <code>Groq</code></sub>
 <br/><br/>
 </td>
 </tr>
